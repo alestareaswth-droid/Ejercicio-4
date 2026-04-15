@@ -1,0 +1,158 @@
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+}
+
+input[type=number] { -moz-appearance:textfield; }
+
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(189, 189, 189);
+}
+
+body{
+    background-color: #191919;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h4{
+    font-weight: 600;
+    margin-bottom: 0.2em;
+    background: linear-gradient(to right, gray, white, white, gray);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: textoanimado 2.5s linear infinite;
+
+}
+
+h2{
+    background: linear-gradient(to right, #8aff94, #55ff45, #55ff45, #8aff90);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: textoanimado 2.5s linear infinite;
+}
+
+section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    
+}
+
+.formulario{
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    padding: 1rem 2rem 3rem;
+    border-radius: 1rem;
+    border: 1px solid #cccccc5b;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #191919;
+    width: 40%;
+    height: 70vh;
+    /* justify-self: center; */
+    align-self: center;
+}
+
+* > input{
+    cursor: text;
+    outline: none;
+    border: none;
+    border: 1px solid #cccccc5b;
+    background-color: #191919;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    text-align: center;
+    color:white;
+    font-weight: 600;
+    width: 82%;
+    transition: all 0.25s ease;
+}
+
+button{
+    cursor: pointer;
+    outline: none;
+    border: none;
+    border-radius: 1rem;
+    padding: 0.5em 1em;
+    color: white;
+    font-weight: 600;
+    background: linear-gradient(to right, #539758, #2a8122, #2d8825, #47854a);
+    background-size: 200%;
+    width: 80%;
+    animation: textoanimado 15s linear infinite;
+    transition: all 0.25s ease;
+}
+
+button:hover{
+    transform: translateY(-0.2em);
+    box-shadow: 0.5em 0.5em 1em #00000048;
+}
+
+* > input:hover, * > input:focus{
+    box-shadow: 0.5em 0.5em 1em rgba(0, 0, 0, 0.336);
+}
+
+@keyframes textoanimado {
+    to{
+        background-position: 200%;
+    }
+}
+
+table {
+    color: rgb(199, 199, 199);
+}
+
+thead{
+    background: linear-gradient(to top, #368a25, #217721);
+    color: white;
+}
+
+th{
+    color: white;
+}
+
+td {
+    text-align: center;
+    border: 1px solid gray;
+    font-weight: 300;
+    color: rgb(211, 211, 211);
+}
+
+tbody tr:hover {
+    background: rgb(235, 213, 255);
+    cursor: pointer;
+}
+
+select{
+    outline: none;
+    border: none;
+
+    padding: 0.5rem 1rem;
+    border: 1px solid #cccccc5b;
+    border-radius: 8px;
+    background-color: rgb(22, 22, 22);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    appearance: none;
+    width: 100%;
+    max-width: 300px;
+
+    appearance: none;
+}
+
+select:hover {
+  border-color: #888;
+}
+
+option{
+    color: gray
+}

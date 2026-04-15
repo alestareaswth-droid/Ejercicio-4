@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+        <div class="formulario">
+            <h2>Alquiler de Habitación</h2>
+            <h4>Ingrese nombre del cliente</h4>
+            <input type="text" name="Nombre" id="nombre">
+            <h4>Seleccione tipo de habitación</h4>
+            <select id="tipoHabitacion">
+                <option value="personal">Personal</option>
+                <option value="familiar">Familiar</option>
+                <option value="suite">Suite</option>
+            </select>
+            <h4>Ingrese cantidad de días</h4>
+            <input type="number" name="Cantidad" id="cantidad">
+            
+            <p id="mensaje" class="mensaje"> </p>
+            <button id="registrar">Registrar estadía</button>
+        </div>
+        <div class="formulario">
+            <h2>RESULTADOS</h2>
+            <h4>Total clientes registrados:</h4>
+            <label id="ClientesRegistrados">0</label>
+            <h4>Total recaudado:</h4>
+            <label id="TotalRecaudado">0</label>
+            <h4>Producto de mayor valor:</h4>
+            <label id="MasSolicitado">NA</label>
+        </div>
+    </section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Nombre</th>
+                <th>Tipo Habitación</th>
+                <th>Días de estadía</th>
+                <th>Tarifa por día</th>
+                <th>Subtotal</th>
+                <th>Impuesto</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+
+        <tbody id="Alquilados"></tbody>
+    </table>
+
+        <script src="alquiler.js"></script>
+</body>
+</html>
+
+<!-- Desarrolle un sistema de alquiler de habitaciones donde 
+ se registren clientes ingresando su nombre, tipo de 
+ habitación y cantidad de días de estadía. 
+ El sistema debe calcular la tarifa por día según el tipo de 
+ habitación, el subtotal, el impuesto y el total a pagar. 
+ Cada registro debe mostrarse en una tabla. Al final, 
+ el sistema debe mostrar el total de clientes registrados, 
+ el total recaudado y el tipo de habitación más solicitado. -->
